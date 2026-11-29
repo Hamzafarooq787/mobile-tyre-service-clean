@@ -593,52 +593,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="card-topline"><span class="card-top-icon"><svg class="icon"><use href="#i-message" /></svg></span><span class="card-availability"><span class="live-dot"></span> <span data-opening-hours>Mobile tyre fitting near you 24/7</span></span></div>
           <h2 id="quote-title">Get a quick tyre quote</h2>
           <p class="quote-subtitle">Tell us where you are, what you drive and how we can help.</p>
-          <form id="quote-form" method="post" novalidate>
-            <div class="input-pair">
-              <div class="form-field">
-                <label for="full-name">Your name <span class="required" aria-hidden="true">*</span></label>
-                <input id="full-name" name="fullName" type="text" autocomplete="name" required maxlength="100" aria-describedby="full-name-error" />
-                <p class="field-error" id="full-name-error"></p>
-              </div>
-              <div class="form-field">
-                <label for="quote-phone">Phone number <span class="required" aria-hidden="true">*</span></label>
-                <input id="quote-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="30" aria-describedby="quote-phone-error" />
-                <p class="field-error" id="quote-phone-error"></p>
-              </div>
-            </div>
-            <div class="form-field">
-              <label for="postcode">Your location <span class="required" aria-hidden="true">*</span></label>
-              <div class="input-wrap"><svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg><input id="postcode" name="postcode" type="text" placeholder="Enter your location" autocomplete="postal-code" required maxlength="100" aria-describedby="postcode-error" /></div>
-              <p class="field-error" id="postcode-error"></p>
-            </div>
-            <div class="input-pair">
-              <div class="form-field">
-                <label for="service">What do you need? <span class="required" aria-hidden="true">*</span></label>
-                <select id="service" name="service" required aria-describedby="service-error">
-                  <option value="">Choose a service</option>
-                  <option>Mobile tyre fitting</option>
-                  <option>Emergency tyre call-out</option>
-                  <option>Urgent tyre assistance</option>
-                  <option>Same-day tyre fitting</option>
-                  <option>Run-flat tyre fitting</option>
-                  <option>Roadside tyre support</option>
-                  <option>Puncture or flat tyre help</option>
-                  <option>Mobile tyre replacement</option>
-                </select>
-                <p class="field-error" id="service-error"></p>
-              </div>
-              <div class="form-field">
-                <label for="vehicle">Vehicle type</label>
-                <select id="vehicle" name="vehicle"><option value="">Select vehicle</option><option>Car</option><option>Van</option><option>Light commercial vehicle</option></select>
-              </div>
-            </div>
-            <label for="tyre-size">Tyre size <span class="optional">(if known)</span></label>
-            <div class="input-wrap"><svg class="icon" aria-hidden="true"><use href="#i-wheel" /></svg><input id="tyre-size" name="tyreSize" type="text" placeholder="e.g. 205/55 R16" maxlength="60" /></div>
-            <button type="submit" class="btn btn-green quote-submit" disabled><svg class="icon" aria-hidden="true"><use href="#i-message" /></svg> Request quote on WhatsApp <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow" /></svg></button>
-            <p id="quote-status" class="quote-status" role="status" aria-live="polite" aria-atomic="true"></p>
-            <noscript><p class="quote-status">Use the WhatsApp or call button to request a quote.</p></noscript>
-            <p class="quote-disclaimer"><svg class="icon"><use href="#i-shield" /></svg> Opens WhatsApp with your details. You choose when to send the message.</p>
-          </form>
           <div class="quote-card-footer">Need help immediately? <a class="js-call" href="tel:07341251404">Call our team <svg class="icon"><use href="#i-arrow" /></svg></a></div>
         </aside>
       </div>
@@ -891,78 +845,6 @@ document.addEventListener('auxclick', event => {
   if (event.button === 1) trackLink(event);
 });
 
-function setupQuoteForm() {
-  const form = document.getElementById('quote-form');
-  const status = document.getElementById('quote-status');
-  const fields = [
-    [form.elements.fullName, value => value ? '' : 'Enter your name.'],
-    [form.elements.phone, value => {
-      if (!value) return 'Enter your phone number.';
-      const compact = value.replace(/[\s().-]/g, '');
-      const national = compact.replace(/^(?:\+44|0044)0?/, '0');
-      return /^0(?:1\d{8,9}|2\d{9}|3\d{9}|7\d{9}|8\d{8,9}|9\d{9})$/.test(national)
-        ? '' : 'Enter a valid UK phone number.';
-    }],
-    [form.elements.postcode, value => value ? '' : 'Enter your location.'],
-    [form.elements.service, value => value ? '' : 'Choose a tyre service.']
-  ];
-
-  function validate(field, rule) {
-    const message = rule(field.value.trim());
-    document.getElementById(field.id + '-error').textContent = message;
-    if (message) field.setAttribute('aria-invalid', 'true');
-    else field.removeAttribute('aria-invalid');
-    return !message;
-  }
-
-  for (const [field, rule] of fields) {
-    field.addEventListener('input', () => {
-      if (field.hasAttribute('aria-invalid')) validate(field, rule);
-      status.textContent = '';
-      delete status.dataset.state;
-    });
-  }
-
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    const invalid = fields.filter(([field, rule]) => !validate(field, rule));
-    if (invalid.length) {
-      status.dataset.state = 'error';
-      status.textContent = 'Check the highlighted fields and try again.';
-      invalid[0][0].focus();
-      return;
-    }
-
-    const service = form.elements.service.value;
-    const message = [
-      "Hi Meli's Mobile Tyre Fitting, I'd like a quote.",
-      '',
-      'Name: ' + form.elements.fullName.value.trim(),
-      'Phone: ' + form.elements.phone.value.trim(),
-      'Location: ' + form.elements.postcode.value.trim(),
-      'Service: ' + service,
-      'Vehicle: ' + (form.elements.vehicle.value || 'Not provided'),
-      'Tyre size: ' + (form.elements.tyreSize.value.trim() || 'Not provided')
-    ].join('\n');
-
-    const link = document.createElement('a');
-    const url = new URL(document.querySelector(whatsappLinks).href);
-    url.searchParams.set('text', message);
-    link.href = url.href;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    trackContact('form_submit', 'hero', service);
-    // Track the handoff without placing form details in the data layer.
-    link.addEventListener('click', () => trackContact('whatsapp_click', 'hero', service));
-    link.click();
-    status.dataset.state = 'success';
-    status.textContent = 'Thank you — your quote request is ready. Tap Send in WhatsApp to finish.';
-  });
-
-  form.querySelector('button[type="submit"]').disabled = false;
-}
-
-setupQuoteForm();
 applyClientData();
 document.getElementById('year').textContent = String(new Date().getFullYear());
 </script>
