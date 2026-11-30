@@ -9,13 +9,13 @@ export default function Page() {
     <Header/>
     <ServiceDetailPage
       eyebrow="Always Available"
-      title="24/7 Mobile Tyre Assistance in Birmingham"
+      title="24/7 Mobile Tyre Assistance in England"
       subtitle="Day or night, when tyre problems can’t wait. We keep the process straightforward, confirm details quickly, and aim for a smooth resolution."
       heroImage="/services/service-3.jpg"
       highlights={[
         "Support available day and night",
         "Simple contact and quick coordination",
-        "Coverage across Birmingham areas",
+        "Coverage across England",
         "Safety-first approach",
       ]}
       bullets={[

@@ -9,12 +9,12 @@ export default function Page() {
     <Header/>
     <ServiceDetailPage
       eyebrow="24/7 Support"
-      title="Emergency Tyre Call-Out in Birmingham"
+      title="Same-Day Tyre Fitting in England"
       subtitle="If it’s not safe to continue driving, we come to you. Quick coordination, professional service, and a focus on getting you mobile again."
       heroImage="/services/emergency-tyre.jpg"
       highlights={[
         "Fast response for urgent tyre issues",
-        "Support across Birmingham postcodes",
+        "Subject to tyre and technician availability",
         "Roadside-friendly process",
         "Clear ETA and next steps",
       ]}
