@@ -22,7 +22,7 @@ type Props = {
 };
 
 export default function ServiceDetailPage({
-  eyebrow = "Service in Birmingham",
+  eyebrow = "Service in England",
   title,
   subtitle,
   heroImage,
@@ -164,7 +164,7 @@ export default function ServiceDetailPage({
                 </div>
 
                 <div className="mt-6 text-xs text-gray-500">
-                  Mobile service covering Birmingham and surrounding areas.
+                  Mobile service covering England.
                 </div>
               </div>
             </aside>

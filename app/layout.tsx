@@ -54,11 +54,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-5V3XFN2S');`,
           }}
         />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1183789943911563"
-          crossOrigin="anonymous"
-        />
       </head>
       <body
         className={`${jost.variable} font-sans antialiased`}
