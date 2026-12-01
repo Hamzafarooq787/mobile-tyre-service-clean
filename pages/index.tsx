@@ -27,6 +27,7 @@ export default function HomePage({ css, portrait }: { css: string; portrait: str
   return (
     <>
       <Head>
+        <link rel="preload" as="image" href="/background/home-wide.avif" media="(min-width: 701px)" fetchPriority="high" />
         <style dangerouslySetInnerHTML={{ __html: css }} />
         <title>Meli’s Mobile Tyre | Mobile Tyre Fitting &amp; Repair in England</title>
         <meta name="description" content="Mobile tyre fitting, puncture repair and tyre replacement at home, work or the roadside in England. Call 07341 251404. Typical arrival: 35–60 minutes." />

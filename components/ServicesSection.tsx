@@ -7,13 +7,13 @@ const services = [
   {
     title: "Mobile Tyre Replacement",
     desc: "On-site tyre replacement carried out at your home, workplace, or roadside using professional-grade equipment.",
-    image: "/services/service-1.webp",
+    image: "/services/service-1.avif",
     href: "/mobile-tyre-replacement",
   },
   {
     title: "Emergency Tyre Call-Out",
     desc: "Rapid tyre assistance when you are unable to drive safely due to punctures or tyre damage.",
-    image: "/services/service-2.webp",
+    image: "/services/service-2.avif",
     href: "/emergency-tyre-fitting",
   },
   {
@@ -37,7 +37,7 @@ const services = [
   {
     title: "Mobile Puncture Repair",
     desc: "Complete roadside tyre solutions including puncture issues and full tyre replacement on-site.",
-    image: "/services/service-6.webp",
+    image: "/services/service-6.avif",
     href: "/puncture-repair",
   },
 ];

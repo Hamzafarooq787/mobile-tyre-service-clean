@@ -17,7 +17,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="inline-block mb-4">
               <Image
-                unoptimized src="/brand-compact.webp"
+                unoptimized src="/brand-small.avif"
                 alt="Meli's Mobile Tyre"
                 width={160}
                 height={63}
