@@ -8,6 +8,7 @@ const jost = Jost({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://melismobiletyre.co.uk"),
   title: "Mobile Tyre Service - Fast & Reliable Tyre Fitting",
   description: "Professional mobile tyre service at your location. Emergency callouts, same-day service, and expert tyre fitting available 24/7. Get your tyres fitted wherever you are.",
   keywords: ["mobile tyre service", "tyre fitting", "emergency tyre callout", "mobile mechanic", "tyre replacement", "24/7 tyre service"],

@@ -20,7 +20,7 @@ export default function Footer() {
                 src="/logo.png"
                 alt="Meli's Mobile Tyre"
                 width={160}
-                height={53}
+                height={63}
                 className="h-10 w-auto"
               />
             </Link>
@@ -33,7 +33,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Quick Links</h4>
+            <h2 className="text-white font-semibold mb-4">Quick Links</h2>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="/" className="hover:text-[#7CFC00]">
@@ -60,10 +60,10 @@ export default function Footer() {
 
           {/* Services (ALL linked to Services page) */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Our Services</h4>
+            <h2 className="text-white font-semibold mb-4">Our Services</h2>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/services" className="hover:text-[#7CFC00]">
+                <Link href="/mobile-tyre-fitting" className="hover:text-[#7CFC00]">
                   Mobile Tyre Fitting
                 </Link>
               </li>
@@ -87,7 +87,7 @@ export default function Footer() {
 
           {/* Contact Info (ALL linked to Contact page) */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Contact Information</h4>
+            <h2 className="text-white font-semibold mb-4">Contact Information</h2>
 
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-3">
@@ -127,7 +127,7 @@ export default function Footer() {
         <div className="mt-16 border-t border-white/10" />
 
         {/* Bottom bar */}
-        <div className="py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+        <div className="py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
           <div>
             Design & Develop by{" "}
             <a

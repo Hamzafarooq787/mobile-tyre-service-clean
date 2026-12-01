@@ -18,9 +18,9 @@ export default function ServiceHighlights() {
               <Clock className="text-black" size={20} />
             </div>
 
-            <h3 className="text-lg font-semibold">
+            <h2 className="text-lg font-semibold">
               Fast Call-Out Response
-            </h3>
+            </h2>
 
             <p className="text-sm text-gray-400 mt-2 leading-relaxed">
               Quick attendance with efficient mobile tyre fitting, reducing
@@ -37,9 +37,9 @@ export default function ServiceHighlights() {
               <MapPin className="text-black" size={20} />
             </div>
 
-            <h3 className="text-lg font-semibold">
+            <h2 className="text-lg font-semibold">
               Extensive Coverage Area
-            </h3>
+            </h2>
 
             <p className="text-sm text-gray-400 mt-2 leading-relaxed">
               Mobile service available across England,
@@ -56,9 +56,9 @@ export default function ServiceHighlights() {
               <ShieldCheck className="text-black" size={20} />
             </div>
 
-            <h3 className="text-lg font-semibold">
+            <h2 className="text-lg font-semibold">
               Reliable & Professional Service
-            </h3>
+            </h2>
 
             <p className="text-sm text-gray-400 mt-2 leading-relaxed">
               Fully equipped mobile tyre fitting handled by experienced

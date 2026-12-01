@@ -10,12 +10,9 @@ export default function Hero() {
       {/* HERO */}
 <section
   className="relative w-full pt-24 md:pt-32 min-h-[90vh] flex items-center"
-  style={{
-    backgroundImage: "url('/background/hero-bg.jpg')",
-    backgroundSize: "cover",
-    backgroundPosition: "center",
-  }}
+
 >
+  <img src="/background/hero-bg.webp" srcSet="/background/hero-small.webp 700w, /background/hero-bg.webp 1440w" sizes="100vw" fetchPriority="high" alt="" className="absolute inset-0 w-full h-full object-cover" />
   {/* Dark overlay */}
   <div className="absolute inset-0 bg-black/60" />
 
@@ -43,9 +40,7 @@ export default function Hero() {
 
       {/* Description */}
       <p className="mt-6 sm:mt-8 md:mt-10 text-lg sm:text-xl md:text-2xl font-semibold max-w-2xl text-gray-200 leading-relaxed px-4">
-        On-demand mobile tyre fitting for cars and vans. Whether you are at home,
-        work, or roadside, we come fully equipped to get you moving safely without
-        delay.
+        Meli’s Mobile Tyre fits and repairs car and van tyres across England. Call from home, work or the roadside with your postcode and tyre size. Typical arrival: 35–60 minutes.
       </p>
 
       {/* CTA Buttons */}

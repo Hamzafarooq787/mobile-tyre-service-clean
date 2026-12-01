@@ -51,9 +51,9 @@ export default function WhyChooseUs() {
                   </div>
 
                   <div>
-                    <h4 className="text-white font-semibold">
+                    <h3 className="text-white font-semibold">
                       {item.title}
-                    </h4>
+                    </h3>
                     <p className="text-sm text-gray-400 mt-1">
                       {item.desc}
                     </p>
@@ -67,7 +67,7 @@ export default function WhyChooseUs() {
           <div className="relative max-w-xl mx-auto lg:mx-0">
             <div className="overflow-hidden rounded-2xl">
               <img
-                src="/background/Why-choose-us.jpg"
+                loading="lazy" decoding="async" src="/background/Why-choose-us.webp"
                 alt="Mobile tyre technician"
                 className="
                   w-full h-[420px] object-cover

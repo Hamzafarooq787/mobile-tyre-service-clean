@@ -1,4 +1,4 @@
-"use client";
+
 
 import Link from "next/link";
 import { siteConfig } from "../config/site";
@@ -7,38 +7,38 @@ const services = [
   {
     title: "Mobile Tyre Replacement",
     desc: "On-site tyre replacement carried out at your home, workplace, or roadside using professional-grade equipment.",
-    image: "/services/service-1.jpg",
-    href: "/services/mobile-tyre-replacement",
+    image: "/services/service-1.webp",
+    href: "/mobile-tyre-replacement",
   },
   {
     title: "Emergency Tyre Call-Out",
     desc: "Rapid tyre assistance when you are unable to drive safely due to punctures or tyre damage.",
-    image: "/services/service-2.jpg",
-    href: "/services/emergency-tyre-call-out",
+    image: "/services/service-2.webp",
+    href: "/emergency-tyre-fitting",
   },
   {
-    title: "24/7 Tyre Assistance",
+    title: "Local Mobile Tyre Fitters",
     desc: "Round-the-clock support for urgent tyre problems, day or night, whenever you need help.",
-    image: "/services/service-3.jpg",
-    href: "/services/24-7-tyre-assistance",
+    image: "/services/service-3.webp",
+    href: "/mobile-tyres-near-me",
   },
   {
-    title: "Same-Day Tyre Fitting",
+    title: "Tyre Fitting at Home",
     desc: "Book early and get your tyres fitted the same day without visiting a garage or workshop.",
-    image: "/services/service-4.jpg",
-    href: "/services/same-day-tyre-fitting",
+    image: "/services/service-4.webp",
+    href: "/tyre-fitting-at-home",
   },
   {
     title: "Run-Flat Tyre Specialists",
     desc: "Correct and safe installation of run-flat tyres carried out by experienced professionals.",
-    image: "/services/tyre-replacement1.jpg",
-    href: "/services/run-flat-tyre-fitting",
+    image: "/services/tyre-replacement1.webp",
+    href: "/run-flat-tyres",
   },
   {
-    title: "Roadside Tyre Support",
+    title: "Mobile Puncture Repair",
     desc: "Complete roadside tyre solutions including puncture issues and full tyre replacement on-site.",
-    image: "/services/service-6.jpg",
-    href: "/services/roadside-tyre-support",
+    image: "/services/service-6.webp",
+    href: "/puncture-repair",
   },
 ];
 
@@ -79,14 +79,14 @@ export default function ServicesSection() {
             >
               {/* Image */}
               <div className="overflow-hidden">
-                <div
+                <img loading="lazy" decoding="async" src={service.image} alt=""
                   className="
                     h-64 sm:h-72
-                    bg-cover bg-center
+                    object-cover object-center w-full
                     transition-transform duration-500
                     group-hover:scale-110
                   "
-                  style={{ backgroundImage: `url(${service.image})` }}
+
                 />
               </div>
 
@@ -114,7 +114,7 @@ export default function ServicesSection() {
 
                 {/* Learn more */}
                 <div className="mt-5">
-                  <Link href="/services">
+                  <Link href={service.href} prefetch={false} aria-label={`Learn more about ${service.title.toLowerCase()}`}>
                     <span
                       className="
         inline-block text-sm font-semibold cursor-pointer

@@ -21,7 +21,7 @@ export default function Header() {
           src="/logo.png"
           alt="Meli's Mobile Tyre"
           width={180}
-          height={60}
+          height={71}
           className="h-12 w-auto"
           priority
         />
@@ -47,7 +47,7 @@ export default function Header() {
           src="/logo.png"
           alt="Meli's Mobile Tyre"
           width={160}
-          height={53}
+          height={63}
           className="h-10 w-auto"
           priority
         />
