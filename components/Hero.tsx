@@ -12,7 +12,10 @@ export default function Hero() {
   className="relative w-full pt-24 md:pt-32 min-h-[90vh] flex items-center"
 
 >
-  <img src="/background/hero-bg.webp" srcSet="/background/hero-small.webp 700w, /background/hero-bg.webp 1440w" sizes="100vw" fetchPriority="high" alt="" className="absolute inset-0 w-full h-full object-cover" />
+  <picture>
+    <source media="(max-width: 700px)" srcSet="/background/home-portrait.avif" />
+    <img src="/background/home-wide.avif" fetchPriority="high" alt="" className="absolute inset-0 w-full h-full object-cover" />
+  </picture>
   {/* Dark overlay */}
   <div className="absolute inset-0 bg-black/60" />
 

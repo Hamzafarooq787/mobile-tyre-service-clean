@@ -18,7 +18,7 @@ export default function Header() {
       {/* Left: Logo */}
       <Link href="/" className="flex items-center">
         <Image
-          src="/logo.png"
+          unoptimized src="/brand-compact.webp"
           alt="Meli's Mobile Tyre"
           width={180}
           height={71}
@@ -44,7 +44,7 @@ export default function Header() {
       {/* Logo */}
       <Link href="/" className="flex items-center">
         <Image
-          src="/logo.png"
+          unoptimized src="/brand-compact.webp"
           alt="Meli's Mobile Tyre"
           width={160}
           height={63}

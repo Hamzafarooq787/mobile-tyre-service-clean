@@ -17,7 +17,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="inline-block mb-4">
               <Image
-                src="/logo.png"
+                unoptimized src="/brand-compact.webp"
                 alt="Meli's Mobile Tyre"
                 width={160}
                 height={63}
@@ -134,7 +134,7 @@ export default function Footer() {
               href="https://linkedo.co.uk/"
               target="_blank"
               rel="nofollow noopener noreferrer"
-              className="text-[#7CFC00] hover:text-[#6DD600] transition-colors duration-300"
+              className="underline underline-offset-2 text-[#7CFC00] hover:text-[#6DD600] transition-colors duration-300"
             >
               Linkedo
             </a>
