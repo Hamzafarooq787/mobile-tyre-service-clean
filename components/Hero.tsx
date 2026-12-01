@@ -4,7 +4,7 @@ import { siteConfig } from "../config/site";
 import FloatingContactIcons from "./FloatingContactIcons";
 import ServiceHighlights from "./ServiceHighlights";
 
-export default function Hero() {
+export default function Hero({ portrait = "/background/home-portrait.avif" }: { portrait?: string }) {
   return (
     <>
       {/* HERO */}
@@ -13,7 +13,7 @@ export default function Hero() {
 
 >
   <picture>
-    <source media="(max-width: 700px)" srcSet="/background/home-portrait.avif" />
+    <source media="(max-width: 700px)" srcSet={portrait} />
     <img src="/background/home-wide.avif" fetchPriority="high" alt="" className="absolute inset-0 w-full h-full object-cover" />
   </picture>
   {/* Dark overlay */}
