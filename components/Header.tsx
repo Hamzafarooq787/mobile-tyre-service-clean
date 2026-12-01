@@ -1,12 +1,12 @@
 "use client";
 
-import { useState } from "react";
+
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "../config/site";
 
 export default function Header() {
-  const [open, setOpen] = useState(false);
+
 
   return (
     <header className="w-full bg-black/90 backdrop-blur-md text-white fixed top-0 left-0 right-0 z-50 border-b border-white/10">
@@ -57,70 +57,19 @@ export default function Header() {
       <div className="flex items-center gap-4">
         
 
-        <button
-          onClick={() => setOpen(!open)}
-          className="w-10 h-10 flex items-center justify-center border border-white/30 rounded-md hover:bg-white/10 transition-colors"
-          aria-label="Toggle menu"
-        >
-          <span className="text-lg">{open ? "✕" : "☰"}</span>
-        </button>
+        <details className="relative">
+          <summary aria-label="Toggle menu" className="list-none cursor-pointer px-3 py-2 rounded-md border border-white/30">☰</summary>
+          <nav aria-label="Mobile navigation" className="absolute right-0 mt-2 grid gap-2 min-w-48 rounded-lg bg-black p-3">
+            <a className="p-2" href="/">Home</a>
+            <a className="p-2" href="/services">Services</a>
+            <a className="p-2" href="/about">About Us</a>
+            <a className="p-2" href="/contact">Contact</a>
+            <a className="p-2" href={siteConfig.links.whatsappLink}>WhatsApp Us</a>
+          </nav>
+        </details>
       </div>
     </div>
   </div>
-
-  {/* Mobile Menu with glass effect */}
-  {open && (
-    <div className="md:hidden bg-black/95 backdrop-blur-lg border-t border-white/20 shadow-2xl">
-      <nav className="flex flex-col px-4 py-6 gap-5">
-        <Link 
-          href="/" 
-          onClick={() => setOpen(false)} 
-          className="py-3 px-4 text-lg font-medium hover:text-[#7CFC00] hover:bg-white/5 rounded-lg transition-colors"
-        >
-          Home
-        </Link>
-        <Link 
-          href="/services" 
-          onClick={() => setOpen(false)} 
-          className="py-3 px-4 text-lg font-medium hover:text-[#7CFC00] hover:bg-white/5 rounded-lg transition-colors"
-        >
-          Services
-        </Link>
-        <Link 
-          href="/about" 
-          onClick={() => setOpen(false)} 
-          className="py-3 px-4 text-lg font-medium hover:text-[#7CFC00] hover:bg-white/5 rounded-lg transition-colors"
-        >
-          About Us
-        </Link>
-        <Link 
-          href="/contact" 
-          onClick={() => setOpen(false)} 
-          className="py-3 px-4 text-lg font-medium hover:text-[#7CFC00] hover:bg-white/5 rounded-lg transition-colors"
-        >
-          Contact
-        </Link>
-        
-        {/* Mobile CTA in menu */}
-        <div className="mt-4 pt-4 border-t border-white/20">
-          <a
-            href={siteConfig.links.whatsappLink}
-            onClick={(e) => {
-              (window as any).gtag_report_conversion?.(siteConfig.links.whatsappLink);
-              setOpen(false);
-            }}
-            className="block py-3 px-4 text-center rounded-full font-bold border transition-colors hover:bg-white/10 mb-3"
-            style={{
-              borderColor: siteConfig.brandColor,
-              color: siteConfig.brandColor,
-            }}
-          >
-            WhatsApp Us
-          </a>
-        </div>
-      </nav>
-    </div>
-  )}
 </header>
 
 
