@@ -96,7 +96,7 @@ export default function AboutUsPage() {
                   Emergency Assistance
                 </h3>
                 <p className="text-gray-400">
-                  For punctures or sudden tyre failures, our rapid-response mobile
+                  For flat or damaged tyres, our rapid-response mobile
                   service gets you moving again quickly and safely.
                 </p>
               </div>

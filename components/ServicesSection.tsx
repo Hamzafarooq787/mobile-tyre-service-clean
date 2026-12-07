@@ -12,7 +12,7 @@ const services = [
   },
   {
     title: "Emergency Tyre Call-Out",
-    desc: "Rapid tyre assistance when you are unable to drive safely due to punctures or tyre damage.",
+    desc: "Rapid tyre replacement when a flat or damaged tyre means you cannot drive safely.",
     image: "/services/service-2.avif",
     href: "/emergency-tyre-fitting",
   },
@@ -33,12 +33,6 @@ const services = [
     desc: "Correct and safe installation of run-flat tyres carried out by experienced professionals.",
     image: "/services/tyre-replacement1.webp",
     href: "/run-flat-tyres",
-  },
-  {
-    title: "Mobile Puncture Repair",
-    desc: "Complete roadside tyre solutions including puncture issues and full tyre replacement on-site.",
-    image: "/services/service-6.avif",
-    href: "/puncture-repair",
   },
 ];
 

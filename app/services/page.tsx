@@ -30,7 +30,7 @@ export default function ServicesPage() {
     },
     {
       title: "Emergency Tyre Call-Out",
-      text: "Rapid assistance when driving is unsafe due to a puncture or tyre failure.",
+      text: "Rapid tyre replacement when a flat or damaged tyre means driving is unsafe.",
       image: "/services/emergency-tyre.jpg",
       href: "/services/emergency-tyre-call-out",
     },

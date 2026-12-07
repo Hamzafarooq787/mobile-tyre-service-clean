@@ -29,11 +29,11 @@ export default function HomePage({ css, portrait }: { css: string; portrait: str
       <Head>
         <link rel="preload" as="image" href="/background/home-wide.avif" media="(min-width: 701px)" fetchPriority="high" />
         <style dangerouslySetInnerHTML={{ __html: css }} />
-        <title>Meli’s Mobile Tyre | Mobile Tyre Fitting &amp; Repair in England</title>
-        <meta name="description" content="Mobile tyre fitting, puncture repair and tyre replacement at home, work or the roadside in England. Call 07341 251404. Typical arrival: 35–60 minutes." />
+        <title>Meli’s Mobile Tyre | Mobile Tyre Fitting &amp; Replacement in England</title>
+        <meta name="description" content="Mobile tyre fitting and replacement at home, work or the roadside in England. Call 07341 251404. Typical arrival: 35–60 minutes." />
         <link rel="canonical" href="https://melismobiletyre.co.uk/" />
         <meta property="og:title" content="Meli’s Mobile Tyre | Mobile Tyre Fitting in England" />
-        <meta property="og:description" content="Mobile tyre fitting and repair at your home, workplace or roadside location in England." />
+        <meta property="og:description" content="Mobile tyre fitting and replacement at your home, workplace or roadside location in England." />
         <meta property="og:image" content="https://melismobiletyre.co.uk/opengraph-image.png" />
         <meta property="og:url" content="https://melismobiletyre.co.uk/" />
         <meta name="twitter:card" content="summary_large_image" />

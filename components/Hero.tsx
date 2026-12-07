@@ -43,7 +43,7 @@ export default function Hero({ portrait = "/background/home-portrait.avif" }: { 
 
       {/* Description */}
       <p className="mt-6 sm:mt-8 md:mt-10 text-lg sm:text-xl md:text-2xl font-semibold max-w-2xl text-gray-200 leading-relaxed px-4">
-        Meli’s Mobile Tyre fits and repairs car and van tyres across England. Call from home, work or the roadside with your postcode and tyre size. Typical arrival: 35–60 minutes.
+        Meli’s Mobile Tyre fits and replaces car and van tyres across England. Call from home, work or the roadside with your postcode and tyre size. Typical arrival: 35–60 minutes.
       </p>
 
       {/* CTA Buttons */}
