@@ -21,6 +21,8 @@ const nextConfig: NextConfig = {
       { source: "/tyres-fitted-at-home", destination: "/ads/melis/tyres-fitted-at-home.html" },
       { source: "/same-day-mobile-tyre-fitting", destination: "/ads/melis/same-day-mobile-tyre-fitting.html" },
       { source: "/emergency-tyre-call-out", destination: "/ads/melis/emergency-tyre-call-out.html" },
+      { source: "/privacy-policy", destination: "/ads/melis/privacy-policy.html" },
+      { source: "/terms-and-conditions", destination: "/ads/melis/terms-and-conditions.html" },
     ];
   },
   images: {

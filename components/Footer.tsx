@@ -140,6 +140,12 @@ export default function Footer() {
             </a>
           </div>
           <div>
+            <Link href="/privacy-policy" className="hover:text-[#7CFC00]">
+              Privacy Policy
+            </Link>{" · "}
+            <Link href="/terms-and-conditions" className="hover:text-[#7CFC00]">
+              Terms &amp; Conditions
+            </Link>{" · "}
             © 2026 Meli's Mobile Tyre Fitting. All rights reserved.
           </div>
         </div>
