@@ -16,6 +16,11 @@ const nextConfig: NextConfig = {
       { source: "/tyre-fitting-at-home", destination: "/ads/melis/tyre-fitting-at-home.html" },
       { source: "/mobile-tyres-near-me", destination: "/ads/melis/mobile-tyres-near-me.html" },
       { source: "/run-flat-tyres", destination: "/ads/melis/run-flat-tyres.html" },
+      { source: "/mobile-tyre-fitter-near-me", destination: "/ads/melis/mobile-tyre-fitter-near-me.html" },
+      { source: "/mobile-tyre-company", destination: "/ads/melis/mobile-tyre-company.html" },
+      { source: "/tyres-fitted-at-home", destination: "/ads/melis/tyres-fitted-at-home.html" },
+      { source: "/same-day-mobile-tyre-fitting", destination: "/ads/melis/same-day-mobile-tyre-fitting.html" },
+      { source: "/emergency-tyre-call-out", destination: "/ads/melis/emergency-tyre-call-out.html" },
     ];
   },
   images: {
