@@ -1,6 +1,19 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async headers() {
+    return [
+      "/ads/melis/:name.webp",
+      "/ads/melis/:name.avif",
+      "/ads/melis/:name.jpg",
+      "/ads/melis/icons/:name.png",
+      "/ads/melis/icons/:name.ico",
+      "/ads/melis/icons/:name.webmanifest",
+    ].map((source) => ({
+      source,
+      headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+    }));
+  },
   async redirects() {
     return [
       { source: "/puncture-repair", destination: "/mobile-tyre-fitting", statusCode: 301 },
